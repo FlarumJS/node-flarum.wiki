@@ -1,7 +1,5 @@
 # Installation
 
----
-
 ### What you need
 To install and use FlarumJS, you need [NodeJS](http://nodejs.org) and [NPM](http://npmjs.org) installed.
 * NodeJS: http://nodejs.org
